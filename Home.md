@@ -4,7 +4,7 @@ Whether you're an experienced artist or just starting out, ColorSync provides a 
 
 | Section of the project |
 | ------------------------------------- |
-| [Installation]() |
+| [Installation](./Installation) |
 | [Project Overview & Features](./Project-Overview-&-Features) |
 | [Backend Documentation]() |
 | [Frontend Documentation]() |
