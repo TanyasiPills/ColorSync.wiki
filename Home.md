@@ -1,1 +1,14 @@
-Welcome to the ColorSync wiki!
+ColorSync is a creative platform designed by artists, for artists, where you can share your work and collaborate on drawings in real-time!
+
+Whether you're an experienced artist or just starting out, ColorSync provides a space for you to connect with others and share your passion.
+
+
+## What is ColorSync?
+ColorSync is a social media platform for artists that enables users to:
+
+* Share artwork: Upload and display your creations for the world to see.
+* Collaborate: Work together with other artists on drawings in real-time.
+
+* Discover: Explore a wide variety of artwork and interact with other artists.
+
+* Community: Comment, like, and engage with fellow creatives.
