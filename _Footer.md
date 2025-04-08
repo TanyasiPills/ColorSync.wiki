@@ -1,0 +1,1 @@
+This project is a **group project** developed for a **school exam** and is not intended for use in any other case.
