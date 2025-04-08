@@ -2,6 +2,12 @@ ColorSync is a creative platform designed by artists, for artists, where you can
 
 Whether you're an experienced artist or just starting out, ColorSync provides a space for you to connect with others and share your passion.
 
+| [Project Overview](./Project-Overview) | [Backend Documentation](./Backend-Documentation) | [Frontend Documentation](./Frontend-Documentation) |
+| ------------------------------------- | ----------------------------------------------- | ------------------------------------------------ |
+| [Android App Documentation](./Android-App-Documentation) | [Desktop App Documentation](./Desktop-App-Documentation) | [Collaboration Features](./Collaboration-Features) |
+| [Testing](./Testing) | [Contributing](./Contributing) | [License](./License) |
+| [FAQ](./FAQ) |  |  |
+
 
 ## What is ColorSync?
 ColorSync is a social media platform for artists that enables users to:
