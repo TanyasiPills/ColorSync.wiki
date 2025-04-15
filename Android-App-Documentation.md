@@ -8,7 +8,7 @@ You can login or register by filling in all the fields and pressing the big logi
 ## Home
 On the home page you can scroll down to view more posts. You can also search for posts on the top with the search bar.  
 If you want to search for tags simply put a # symbol before each tag. The text and tags can be in any order.  
-To go back to your feed from searching you can clear the search bar with the X on the right or delete it manually and either pressing done on the keyboard or just closing the keyboard.
+To go back to your feed from searching you can clear the search bar with the X on the right or delete it manually and either pressing done on the keyboard or just closing the keyboard.  
 <img src="https://github.com/user-attachments/assets/afa36dfc-b887-430f-b86c-b371afc009a2" width="40%">
 <img src="https://github.com/user-attachments/assets/7801ffd0-e597-401b-81b7-96265deedef8" width="40%"><br>
 
