@@ -43,6 +43,10 @@ On your own profile you can also go into the profile settings with the settings 
 
 
 ### Selecting a image
+You can click on a image to view it in full screen. If you touch the screen anywhere the back and the options buttons will appear.  
+Pressing the options button will show a menu where you can change the the image's visibility or delete it.  
+If you want to make a image private or delete that is included in a post, you also have to delete all posts with the image.  
+If you want to post a image that is private, you have to make it public. For both of these you will get popup that can do it.  
 <img src="https://github.com/user-attachments/assets/ffe582f3-229e-4210-a616-30192b02dd64" width="20%">
 <img src="https://github.com/user-attachments/assets/373263c3-7861-46d0-903b-5580f4bea583" width="20%">
 <img src="https://github.com/user-attachments/assets/40e78fd1-bd7f-4d4a-bb46-399ae7074d1e" width="20%">
