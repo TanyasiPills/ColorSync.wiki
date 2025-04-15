@@ -1,7 +1,7 @@
 # User Manual
 ## Login
 On the login page you can switch between login and register with the small button below the password input.  
-You can login or register by filling in all the fields and pressing the big login or register button on the bottom.
+You can login or register by filling in all the fields and pressing the big login or register button on the bottom.  
 <img src="https://github.com/user-attachments/assets/e87713a4-d43d-4993-9715-6e96a56c4198" width="40%">
 <img src="https://github.com/user-attachments/assets/c80bb9b0-ec3e-4da7-8421-d7a38b2f0334" width="40%"><br>
 
@@ -17,7 +17,7 @@ Pressing the plus button in the bottom navigation bar brings you to the home pag
 You have to write the text of the post in the top input field. You can optionally also add tags in the input field below by writing in the tag and pressing done on the keyboard.  
 You can also add a image to your post, you can press the plus icon to upload a image from your device or the folder icon to post a already uploaded image from your account.  
 After choosing where you want to add the image from, you will get to choose from all your images in a scrollable image list below. If you changed your mind you can deselect the image with the X button in the top right of the image.  
-If you are done just press the post button in the top right or if you want to cancel it press the create post button on the navigation bar again.
+If you are done just press the post button in the top right or if you want to cancel it press the create post button on the navigation bar again.  
 <img src="https://github.com/user-attachments/assets/de5f917c-6fb5-4153-9f9b-dfdd6041338a" width="20%">
 <img src="https://github.com/user-attachments/assets/febf339e-7c01-436a-b038-488508a470dc" width="20%">
 <img src="https://github.com/user-attachments/assets/71c2604d-73ae-4299-ac0d-7ba398a156f8" width="20%">
