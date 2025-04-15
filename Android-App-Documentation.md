@@ -12,6 +12,12 @@ To go back to your feed from searching you can clear the search bar with the X o
 <img src="https://github.com/user-attachments/assets/afa36dfc-b887-430f-b86c-b371afc009a2" width="40%">
 <img src="https://github.com/user-attachments/assets/7801ffd0-e597-401b-81b7-96265deedef8" width="40%"><br>
 
+### Create post
+<img src="https://github.com/user-attachments/assets/de5f917c-6fb5-4153-9f9b-dfdd6041338a" width="25%">
+<img src="https://github.com/user-attachments/assets/febf339e-7c01-436a-b038-488508a470dc" width="25%">
+<img src="https://github.com/user-attachments/assets/71c2604d-73ae-4299-ac0d-7ba398a156f8" width="25%">
+<img src="https://github.com/user-attachments/assets/fc1bab6c-96f0-4958-bbd0-210079ad2ab9" width="25%"><br>
+
 
 ## Create post
 <img src="https://github.com/user-attachments/assets/89e03201-ac21-47dc-b108-f0de5db899ae" width="40%"><br>
