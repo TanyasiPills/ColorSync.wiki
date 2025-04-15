@@ -42,5 +42,6 @@ On your own profile you can also go into the profile settings with the settings 
 <img src="https://github.com/user-attachments/assets/df7218c0-15c2-4fe1-8d7f-4b5f1a901da1" width="30%"><br>
 
 ### Settings
-<img src="https://github.com/user-attachments/assets/5589f271-c1c7-4293-842b-51945484bef4" width="40%">
-<img src="https://github.com/user-attachments/assets/ca02dc90-9a8c-4167-8e50-117408c6e8da" width="40%"><br>
+<img src="https://github.com/user-attachments/assets/5589f271-c1c7-4293-842b-51945484bef4" width="30%">
+<img src="https://github.com/user-attachments/assets/36a7420f-f5d4-4dc8-ba44-03aaa892d306" width="30%">
+<img src="https://github.com/user-attachments/assets/d873f6bb-da3d-4278-b013-97266f7ef90d" width="30%"><br>
