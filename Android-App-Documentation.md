@@ -16,15 +16,12 @@ To go back to your feed from searching you can clear the search bar with the X o
 Pressing the plus button in the bottom navigation bar brings you to the home page if you are not there and shows a post reveals window.  
 You have to write the text of the post in the top input field. You can optionally also add tags in the input field below by writing in the tag and pressing done on the keyboard.  
 You can also add a image to your post, you can press the plus icon to upload a image from your device or the folder icon to post a already uploaded image from your account.  
-After choosing where you want to add the image from, you will get to choose from all your images in a scrollable image list below. If you changed your mind you can deselect the image with the X button in the top right of the image.
+After choosing where you want to add the image from, you will get to choose from all your images in a scrollable image list below. If you changed your mind you can deselect the image with the X button in the top right of the image.  
+If you are done just press the post button in the top right or if you want to cancel it press the create post button on the navigation bar again.
 <img src="https://github.com/user-attachments/assets/de5f917c-6fb5-4153-9f9b-dfdd6041338a" width="20%">
 <img src="https://github.com/user-attachments/assets/febf339e-7c01-436a-b038-488508a470dc" width="20%">
 <img src="https://github.com/user-attachments/assets/71c2604d-73ae-4299-ac0d-7ba398a156f8" width="20%">
 <img src="https://github.com/user-attachments/assets/fc1bab6c-96f0-4958-bbd0-210079ad2ab9" width="20%"><br>
-
-
-## Create post
-<img src="https://github.com/user-attachments/assets/89e03201-ac21-47dc-b108-f0de5db899ae" width="40%"><br>
 
 
 <img src="https://github.com/user-attachments/assets/74cf76f7-0910-4d4d-b310-8a008ee6467c" width="40%"> homeliked
