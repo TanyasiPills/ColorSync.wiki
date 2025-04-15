@@ -53,3 +53,7 @@ git clone -b Desktop https://github.com/TanyasiPills/ColorSync.git
 
 #### Step 3: Build & Run
 &nbsp;&nbsp;&nbsp;&nbsp; From the solution, you can build and run the program itself, or the program with the installer, creating an msi file to install
+
+## Setup
+In the settings menu(development menu), the server ip should be set to the ip of the server computer  
+![image](https://github.com/user-attachments/assets/9be443f4-939a-4b04-a8f3-cdc4ffbd9db5)
