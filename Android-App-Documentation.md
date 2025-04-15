@@ -41,6 +41,14 @@ On your own profile you can also go into the profile settings with the settings 
 <img src="https://github.com/user-attachments/assets/46b87001-ef21-4b8c-82b7-566a6643995c" width="30%">
 <img src="https://github.com/user-attachments/assets/df7218c0-15c2-4fe1-8d7f-4b5f1a901da1" width="30%"><br>
 
+
+### Selecting a image
+<img src="https://github.com/user-attachments/assets/ffe582f3-229e-4210-a616-30192b02dd64" width="20%">
+<img src="https://github.com/user-attachments/assets/373263c3-7861-46d0-903b-5580f4bea583" width="20%">
+<img src="https://github.com/user-attachments/assets/40e78fd1-bd7f-4d4a-bb46-399ae7074d1e" width="20%">
+<img src="https://github.com/user-attachments/assets/9d36616f-a0da-4bc9-abdf-64af090e6500" width="20%"><br>
+
+
 ### Settings
 Here you can sign out of your account in the top right corner.  
 You can also change your account details, you can select a new profile picture by pressing on your profile picture and choosing a new one.  
