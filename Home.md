@@ -1,4 +1,4 @@
-![FilledTitleStacked.png](https://github.com/TanyasiPills/ColorSync/blob/main/docs/FilledTitleStacked.png)
+![FilledTitleStacked.png](https://github.com/TanyasiPills/ColorSync/blob/main/docs/FilledTitleStacked.png?v=2)
 
 ColorSync is a creative platform designed by artists, for artists, where you can share your work and collaborate on drawings in real-time!
 
