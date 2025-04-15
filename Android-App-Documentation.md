@@ -6,6 +6,8 @@ You can login or register by filling in all the fields and pressing the big logi
 <img src="https://github.com/user-attachments/assets/c80bb9b0-ec3e-4da7-8421-d7a38b2f0334" width="40%"><br>
 
 ## Home
+On the home page you can scroll down to view more posts. You can also search for posts on the top with the search bar.  
+If you want to search for tags simply put a # before the tag. The text and tags can be in any order.
 <img src="https://github.com/user-attachments/assets/afa36dfc-b887-430f-b86c-b371afc009a2" width="40%">
 <img src="https://github.com/user-attachments/assets/7801ffd0-e597-401b-81b7-96265deedef8" width="40%"><br>
 
