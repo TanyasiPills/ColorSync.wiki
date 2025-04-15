@@ -23,6 +23,13 @@ If you are done just press the post button in the top right or if you want to ca
 <img src="https://github.com/user-attachments/assets/71c2604d-73ae-4299-ac0d-7ba398a156f8" width="20%">
 <img src="https://github.com/user-attachments/assets/fc1bab6c-96f0-4958-bbd0-210079ad2ab9" width="20%"><br>
 
+### Posts
+You can like a post by pressing the heart icon in the bottom right and unlike it the same way. Your liked posts will have a full heart, while the not liked ones will only have a empty heart.  
+You can view the comments by pressing the comments button which reveals all the comments in a scrollable view. You can write your own comment on the top of the comments.  
+<img src="https://github.com/user-attachments/assets/c2c8e6e7-1c3b-4179-bd59-ef84973eb04a" width="40%">
+<img src="https://github.com/user-attachments/assets/6e44a0bc-5b70-4636-8a5a-ec38723aac1c" width="40%"><br>
+
+
 ## Profile
 
 
