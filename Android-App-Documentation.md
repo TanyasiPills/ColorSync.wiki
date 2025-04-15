@@ -42,6 +42,9 @@ On your own profile you can also go into the profile settings with the settings 
 <img src="https://github.com/user-attachments/assets/df7218c0-15c2-4fe1-8d7f-4b5f1a901da1" width="30%"><br>
 
 ### Settings
+Here you can sign out of your account in the top right corner.  
+You can also change your account details, you can select a new profile picture by pressing on your profile picture and choosing a new one.  
+After you changed what you wanted you can undo any changes you don't want with the undo button next to it and finally press the change button to finalize.  
 <img src="https://github.com/user-attachments/assets/5589f271-c1c7-4293-842b-51945484bef4" width="30%">
 <img src="https://github.com/user-attachments/assets/36a7420f-f5d4-4dc8-ba44-03aaa892d306" width="30%">
 <img src="https://github.com/user-attachments/assets/d873f6bb-da3d-4278-b013-97266f7ef90d" width="30%"><br>
