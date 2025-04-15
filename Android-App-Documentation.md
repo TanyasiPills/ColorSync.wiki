@@ -37,7 +37,7 @@ You can go to your profile with the bottom navigation bar. Here you can find all
 If you are viewing you own profile you can also upload more images by pressing the plus button in the bottom right.  
 A upload window will show up, where you can choose a image, set the visibility and press upload, or the cancel button in the top right if you changed your mind.  
 On your own profile you can also go into the profile settings with the settings icon in the top right corner. 
-<img src="https://github.com/user-attachments/assets/c7eea294-1bae-4356-9e46-1c5996cea59b" width="30%"> 
+<img src="https://github.com/user-attachments/assets/b10d058d-afff-4791-ba77-93e1e9eb3354" width="30%"> 
 <img src="https://github.com/user-attachments/assets/46b87001-ef21-4b8c-82b7-566a6643995c" width="30%">
 <img src="https://github.com/user-attachments/assets/df7218c0-15c2-4fe1-8d7f-4b5f1a901da1" width="30%"><br>
 
