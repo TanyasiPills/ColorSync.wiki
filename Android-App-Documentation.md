@@ -25,13 +25,21 @@ If you are done just press the post button in the top right or if you want to ca
 
 ### Posts
 You can like a post by pressing the heart icon in the bottom right and unlike it the same way. Your liked posts will have a full heart, while the not liked ones will only have a empty heart.  
+You can visit someone's profile by pressing their profile picture on the post.  
 You can view the comments by pressing the comments button which reveals all the comments in a scrollable view. You can write your own comment on the top of the comments.  
+If there are too many tags to fit on your screen you can scroll the tags left and right.  
 <img src="https://github.com/user-attachments/assets/c2c8e6e7-1c3b-4179-bd59-ef84973eb04a" width="40%">
 <img src="https://github.com/user-attachments/assets/6e44a0bc-5b70-4636-8a5a-ec38723aac1c" width="40%"><br>
 
 
 ## Profile
-
+You can go to your profile with the bottom navigation bar. Here you can find all of the uploaded images, the profile picture and description.  
+If you are viewing you own profile you can also upload more images by pressing the plus button in the bottom right.  
+A upload window will show up, where you can choose a image, set the visibility and press upload, or the cancel button in the top right if you changed your mind.  
+On your own profile you can also go into the profile settings with the settings icon in the top right corner.  
+<img src="https://github.com/user-attachments/assets/46b87001-ef21-4b8c-82b7-566a6643995c" width="30%">
+<img src="https://github.com/user-attachments/assets/c7eea294-1bae-4356-9e46-1c5996cea59b" width="30%">
+<img src="https://github.com/user-attachments/assets/df7218c0-15c2-4fe1-8d7f-4b5f1a901da1" width="30%"><br>
 
 
 <img src="https://github.com/user-attachments/assets/74cf76f7-0910-4d4d-b310-8a008ee6467c" width="40%"> homeliked
