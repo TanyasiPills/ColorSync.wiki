@@ -41,5 +41,6 @@ On your own profile you can also go into the profile settings with the settings 
 <img src="https://github.com/user-attachments/assets/46b87001-ef21-4b8c-82b7-566a6643995c" width="30%">
 <img src="https://github.com/user-attachments/assets/df7218c0-15c2-4fe1-8d7f-4b5f1a901da1" width="30%"><br>
 
-
-<img src="https://github.com/user-attachments/assets/74cf76f7-0910-4d4d-b310-8a008ee6467c" width="40%"> homeliked
+### Settings
+<img src="https://github.com/user-attachments/assets/5589f271-c1c7-4293-842b-51945484bef4" width="40%">
+<img src="https://github.com/user-attachments/assets/ca02dc90-9a8c-4167-8e50-117408c6e8da" width="40%"><br>
