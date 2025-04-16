@@ -17,7 +17,7 @@ Generate a database based on prisma
 ## Running
 Start mysql 
 Start ElasticSearch
-* Run bin\elasticsearch.bat (or bin/elasticsearch on Linux)  
+* Run bin\elasticsearch.bat (or bin/elasticsearch on Linux) * 
 Start the server  
 `npm run start`
 
