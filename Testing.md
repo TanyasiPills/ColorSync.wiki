@@ -31,3 +31,12 @@
 | DT-015       | Receive layer data                   | Other player drawing      | Wait while another player draws                                           | Layer data appears on canvas correctly                                | ✅        | Should be ordered correctly on layer stack        |
 | DT-016       | Send chat message                    | In multiplayer lobby      | Type and send a chat message                                              | Message appears for all connected clients                             | ✅        |                           |
 | DT-017       | Connect to server                    | App launched              | Enter server IP and refresh                                         | Connection successful<br>Lobby list or menu shown                     | ✅        | Handle timeout                      |
+
+
+## Backend Tests
+
+[client-test.html](https://github.com/TanyasiPills/ColorSync/blob/Backend/test/client-test.html) used for testing websocket and some html requests and tested using manual requests with postman and swagger.  
+
+## Android Tests
+
+The features were tested manually inside the app.
