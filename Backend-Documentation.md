@@ -33,6 +33,9 @@ Few emails:
 The backend reindexes the entire database on startup, which is not recommended for production use.
 To disable in search/search.service.ts onModuleInit() change `await this.reindexDatabase();` to `await this.createIndex();`
 
+## Api
+Check out the swagger documentation on /docs for the api documentation.
+
 
 ## Database Model
 ![database model](https://github.com/TanyasiPills/ColorSync/blob/main/Example%20Database/database%20model.png)
