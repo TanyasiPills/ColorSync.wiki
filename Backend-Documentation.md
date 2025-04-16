@@ -21,7 +21,13 @@ Start the server `npm run start`
 
 ## Example Database
 You can download a example database from [main/Example Database/colorsync.sql](https://github.com/TanyasiPills/ColorSync/blob/main/Example%20Database/colorsync.sql).  
-You can download the images for the example database from [main/Example Database/uplodas.zip](https://github.com/TanyasiPills/ColorSync/blob/main/Example%20Database/uploads.zip), place the uploads folder inside the zip into the backend's folder
+You can download the images for the example database from [main/Example Database/uplodas.zip](https://github.com/TanyasiPills/ColorSync/blob/main/Example%20Database/uploads.zip), place the uploads folder inside the zip into the backend's folder.  
+Every user's password is test  
+Few emails:  
+* bob@bob.bob
+* colorful@color.color
+* wil@will.com
+
 
 ## Note
 The backend reindexes the entire database on startup, which is not recommended for production use.
