@@ -75,3 +75,8 @@ this page will take you here if needed, some extra information and you can downl
 
 ![AboutPage](https://github.com/user-attachments/assets/9638663e-cecf-4d9e-bd17-e4a7a145330c)
 
+# Installation
+
+If you want to run this website locally you need to run these commands in the terminal
+`npm i` and `npm run dev` for it to run
+
