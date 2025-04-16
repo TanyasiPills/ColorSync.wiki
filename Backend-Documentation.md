@@ -35,4 +35,4 @@ To disable in search/search.service.ts onModuleInit() change `await this.reindex
 
 
 ## Database Model
-[database model](https://github.com/TanyasiPills/ColorSync/blob/main/Example%20Database/database%20model.png)
+![database model](https://github.com/TanyasiPills/ColorSync/blob/main/Example%20Database/database%20model.png)
