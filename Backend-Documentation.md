@@ -18,4 +18,4 @@ Start the server
 
 ## Note
 The backend reindexes the entire database on startup, which is not recommended for production use.
-In search/search.service.ts onModuleInit() change from `await this.reindexDatabase()`; to `await this.createIndex();`
+To disable in search/search.service.ts onModuleInit() change from `await this.reindexDatabase()`; to `await this.createIndex();`
