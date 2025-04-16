@@ -18,7 +18,7 @@ A mysql server on port 3306 (default) like [xampp](https://www.apachefriends.org
 
 ## Running
 Start mysql  
-Start ElasticSearch (run `bin\elasticsearch.bat` (or `bin/elasticsearch` on Linux))
+Start ElasticSearch (run `bin\elasticsearch.bat` (or `bin/elasticsearch` on Linux))  
 Start the server  
 `npm run start`
 
