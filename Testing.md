@@ -17,11 +17,7 @@
 
 ## Backend Tests
 
-| Test Case ID | Test Description               | Preconditions  | Test Steps                                    | Expected Result                             | Pass/Fail | Notes                                   |
-|--------------|---------------------------------|----------------|-----------------------------------------------|---------------------------------------------|-----------|-----------------------------------------|
-| BE-001       | Login API                       | API deployed   | Send valid login POST request                 | 200 OK + token                              |           |                                         |
-| BE-002       | Fetch user profile              | User logged in | Send GET request for profile                  | 200 OK + correct profile data               |           |                                         |
-          |                                         |
+[client-test.html](https://github.com/TanyasiPills/ColorSync/blob/Backend/test/client-test.html) used for testing websocket and some html requests and tested using manual requests with postman and swagger.  
 
 ## Android Tests
 
