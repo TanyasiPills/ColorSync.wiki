@@ -7,18 +7,18 @@ A mysql server on port 3306 (default) like [xampp](https://www.apachefriends.org
 ## Setup
 1. Download the node packages  
 `npm install`  
-2. Create the .env file based on .env.example  
+2. Create the .env file based on `.env.example ` 
 3. Generate the prisma client  
 `npx prisma generate`  
 4. Generate a database based on prisma  
 `npx prisma db push` 
 
 ### ElasticSearch
-&nbsp;&nbsp;&nbsp;&nbsp; Place [our config]((https://github.com/TanyasiPills/ColorSync/blob/main/docs/elasticsearch.yml)) (or create your own) into \config\elastisearch.yml
+&nbsp;&nbsp;&nbsp;&nbsp; Place [our config]((https://github.com/TanyasiPills/ColorSync/blob/main/docs/elasticsearch.yml)) (or create your own) into `\config\elastisearch.yml`
 
 ## Running
 Start mysql  
-Start ElasticSearch (run bin\elasticsearch.bat (or bin/elasticsearch on Linux))
+Start ElasticSearch (run `bin\elasticsearch.bat` (or `bin/elasticsearch` on Linux))
 Start the server  
 `npm run start`
 
