@@ -21,7 +21,4 @@
 
 ## Android Tests
 
-| Test Case ID | Test Description               | Preconditions  | Test Steps                                    | Expected Result                             | Pass/Fail | Notes                                   |
-|--------------|---------------------------------|----------------|-----------------------------------------------|---------------------------------------------|-----------|-----------------------------------------|
-| AT-001       | App Launch                      | App installed  | Open Android app                             | App opens without crash                     |           |                                         |
-| AT-002       | Notification                   | Logged in      | Trigger notification on post like            | Notification appears correctly               |           |                                         |
+The features were tested manually inside the app.
