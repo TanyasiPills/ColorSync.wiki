@@ -7,12 +7,12 @@ A mysql server on port 3306 (default) like [xampp](https://www.apachefriends.org
 
 ## Installation
 Download the node packages  
-`npm install`
+`npm install`  
 Create the .env file based on .env.example  
 Generate the prisma client  
-`npx prisma generate`
+`npx prisma generate`  
 Generate a database based on prisma  
-`npx prisma db push`
+`npx prisma db push`  
 
 ## Running
 Start mysql  
