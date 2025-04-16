@@ -1,4 +1,4 @@
-### Setup  
+# Setup  
 
 ## Requirements  
 A mysql server on port 3306 (default) like [xampp](https://www.apachefriends.org/download.html)  
@@ -13,7 +13,7 @@ A mysql server on port 3306 (default) like [xampp](https://www.apachefriends.org
 4. Generate a database based on prisma  
 `npx prisma db push` 
 
-# ElasticSearch
+### ElasticSearch
 &nbsp;&nbsp;&nbsp;&nbsp; Place [our config]((https://github.com/TanyasiPills/ColorSync/blob/main/docs/elasticsearch.yml)) (or create your own) into \config\elastisearch.yml
 
 ## Running
