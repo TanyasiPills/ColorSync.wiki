@@ -15,10 +15,19 @@
 | FE-011       | Navbar behavior                 | Different login states | Observe navbar on main, account, login pages | Changes based on login status<br>Post only from main | ✅        | Dropdowns under account change         |
 | FE-012       | About page                      | None           | Visit /about<br>Click download link           | Link opens in new tab<br>Images appear correctly | ✅        |                                         |
 
-## Backend Tests
+## Desktop Tests
 
-[client-test.html](https://github.com/TanyasiPills/ColorSync/blob/Backend/test/client-test.html) used for testing websocket and some html requests and tested using manual requests with postman and swagger.  
-
-## Android Tests
-
-The features were tested manually inside the app.
+| Test Case ID | Test Description                     | Preconditions             | Test Steps                                                                 | Expected Result                                                       | Pass/Fail | Notes                                              |
+|--------------|--------------------------------------|---------------------------|----------------------------------------------------------------------------|------------------------------------------------------------------------|-----------|----------------------------------------------------|
+| DT-001       | Loading                              | App installed             | Open desktop app                                                           | Everything loads without error                                        | ✅        |                                                    |
+| DT-002       | Like functionality                   | User logged in            | Click like on a post                                                      | Frontend and backend update instantly                                 | ✅        | Should do nothing when logged out                 |
+| DT-004       | Post without image and tags          | Logged in                 | Create post without image/tags                                            | Post appears, tags (if any) shown properly                            | ✅        |                                                    |
+| DT-005       | Post new file                        | Logged in                 | Upload and post file                                                      | File uploads successfully, post appears                               | ✅        |                                                    |
+| DT-006       | Post image from profile              | Private image in profile  | Select private image<br>Try to post                                       | Prompt to make image public<br>Then posts normally                    | ✅        |                                                    |
+| DT-007       | Search functionality                 | Posts exist               | Search by tag<br>Search by text                                           | Relevant posts show up in both cases                                  | ✅        |                                                    |
+| DT-010       | Profile page                        | Logged in                 | Open profile page                                                            | Info shown correctly<br>Editable if own profile                       | ✅        |                                                    |
+| DT-013       | Create multiplayer lobby             | Logged in                 | Open multiplayer tab<br>Create new lobby                                  | Lobby is created<br>Lobby ID is displayed<br>Ready to accept players  | ✅        |                                                    |
+| DT-014       | Send drawing data                    | In a multiplayer lobby    | Draw on canvas<br>Observe sync with other clients                         | Other players see drawing updates in near real-time                   | ✅        | Test with various brush types                     |
+| DT-015       | Receive layer data                   | Other player drawing      | Wait while another player draws                                           | Layer data appears on canvas correctly                                | ✅        | Should be ordered correctly on layer stack        |
+| DT-016       | Send chat message                    | In multiplayer lobby      | Type and send a chat message                                              | Message appears for all connected clients                             | ✅        |                           |
+| DT-017       | Connect to server                    | App launched              | Enter server IP and refresh                                         | Connection successful<br>Lobby list or menu shown                     | ✅        | Handle timeout                      |
