@@ -13,6 +13,11 @@ Generate the prisma client
 `npx prisma generate`
 Generate a database based on prisma  
 `npx prisma db push`
+
+## Running
+Start mysql 
+Start ElasticSearch
+* Run bin\elasticsearch.bat (or bin/elasticsearch on Linux)
 Start the server  
 `npm run start`
 
