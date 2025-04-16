@@ -6,7 +6,7 @@ Whether you're an experienced artist or just starting out, ColorSync provides a 
 
 | **Section of the Project** | **Corresponding Pages** |
 |----------------------------|-------------------------|
-| **Getting Started**         | [Installation](./Installation) <br> [Project Overview & Features](./Project-Overview-&-Features) |
+| **Getting Started**         | [Project Overview & Features](./Project-Overview-&-Features) |
 | **Documentation**           | [Backend Documentation](./Backend-Documentation) <br> [Frontend Documentation](./Frontend-Documentation) <br> [Android App Documentation](./Android-App-Documentation) <br> [Desktop App Documentation](./Desktop-App-Documentation) |
 | **Other**                   | [Testing](./Testing) |
 
