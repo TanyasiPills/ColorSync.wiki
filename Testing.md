@@ -21,13 +21,7 @@
 |--------------|---------------------------------|----------------|-----------------------------------------------|---------------------------------------------|-----------|-----------------------------------------|
 | BE-001       | Login API                       | API deployed   | Send valid login POST request                 | 200 OK + token                              |           |                                         |
 | BE-002       | Fetch user profile              | User logged in | Send GET request for profile                  | 200 OK + correct profile data               |           |                                         |
-
-## Desktop Tests
-
-| Test Case ID | Test Description               | Preconditions  | Test Steps                                    | Expected Result                             | Pass/Fail | Notes                                   |
-|--------------|---------------------------------|----------------|-----------------------------------------------|---------------------------------------------|-----------|-----------------------------------------|
-| DT-001       | App Launch                      | App installed  | Open desktop app                             | App opens without crash                     |           |                                         |
-| DT-002       | File Upload                     | Logged in      | Select file and upload                       | File uploads correctly                       |           |                                         |
+          |                                         |
 
 ## Android Tests
 
